@@ -6,7 +6,7 @@ public class Car {
 	
 	String color;
 	protected int licenseNumber;
-private int price; 
+    private int price; 
 
 	public static void main(String[] args) {
 		

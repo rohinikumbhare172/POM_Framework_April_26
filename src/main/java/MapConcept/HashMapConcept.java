@@ -81,7 +81,8 @@ public class HashMapConcept {
 		Map<String,Integer> empMap3= new HashMap<String, Integer>();
 	
 		//collision in storing the data is hashmap -same index and multiple pairs are their then it will create new mode called as -linkedlist node
-		 // 
+		 empMap3.put("abc", 123);
+		 System.out.println(empMap3);
 	}
 
 }

@@ -1,8 +1,5 @@
 package StringConstantPool;
 
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.chrome.ChromeDriver;
-
 public class CharSequenceConcept {
 	//CharSequence is an interface
 	//String ,String buffer,StringBuilder are types
