@@ -18,6 +18,24 @@ public class ArrayListConcept {
 		ar.add(400);
 		
 		System.out.println(ar.size()); //4
+		System.out.println(ar.get(0));
+		// System.out.println(ar.get(4)); //IOB
+		
+		ar.add(4,200);
+		System.out.println(ar.get(4)); //200
+		
+		System.out.println(ar);
+		
+		ar.set(0, 34);
+		System.out.println(ar);
+		
+		ar.remove(0);
+		
+		ar.add("add");
+		System.out.println(ar);
+		
+		
+		
 		
 	}
 

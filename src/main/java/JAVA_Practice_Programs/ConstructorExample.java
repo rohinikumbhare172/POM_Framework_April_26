@@ -26,8 +26,6 @@ public class ConstructorExample {
 	public static void main(String[] args) {
 		ConstructorExample cs=new ConstructorExample(10,"20",31251);
 		cs.display();
-		cs.display();
-
 	}
 
 }

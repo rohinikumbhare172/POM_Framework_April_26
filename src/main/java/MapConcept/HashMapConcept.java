@@ -4,7 +4,7 @@ import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.TreeMap;
-
+import java.util.Map;
 public class HashMapConcept {
 
 	public static void main(String[] args) {
@@ -15,7 +15,7 @@ public class HashMapConcept {
 		//Non-order based collection
 		
 		//HAshmap class (Key value)(parent) ---->LinkedHAshMap(Class) (child)
-		HashMap<String, Integer> empMap= new HashMap<String, Integer>();
+		Map<String, Integer> empMap= new HashMap<String, Integer>();
 		// we have to use put method to add data
 		
 		empMap.put("Tom", 10);
